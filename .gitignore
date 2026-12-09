@@ -1,0 +1,19 @@
+# Môi trường ảo Python
+.venv/
+venv/
+env/
+
+# File tạm của Python & Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Dữ liệu CSV gốc tải từ Kaggle (giữ lại nếu muốn lưu file CSV mẫu nhỏ)
+olist_*.csv
+*.csv
+!sample_orders_input.csv
+
+# File hệ thống & cấu hình IDE cá nhân
+.DS_Store
+Thumbs.db
+.vscode/
