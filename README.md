@@ -24,17 +24,3 @@
 
 - **66.45%** đơn hàng có sai số dự báo trong phạm vi `±5 ngày`; **79.62%** trong phạm vi `±7 ngày`.
 - Mô hình chốt được đóng gói trọn bộ `Pipeline` (`ColumnTransformer` + `RandomForestRegressor`) tại `models/rf_final_model.joblib` (`6.43 MB`).
-
-## 4. Hướng dẫn cài đặt và chạy ứng dụng Streamlit
-
-```bash
-# 1. Tải kho mã nguồn
-git clone [https://github.com/](https://github.com/)<ten-tai-khoan>/<ten-repo>.git
-cd <ten-repo>
-
-# 2. Cài đặt thư viện
-pip install -r requirements.txt
-
-# 3. Khởi chạy ứng dụng web
-streamlit run app.py
-```
